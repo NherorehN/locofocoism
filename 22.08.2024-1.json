@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Tucker",
+    "age": 72,
+    "address": {
+        "street": "Perez Valleys",
+        "city": "Harrisonstad",
+        "state": "Oregon",
+        "zip": "72970"
+    },
+    "contact": {
+        "phone": "(960)690-3535x2072",
+        "servicePhone": "800434825"
+    },
+    "birthday": "1953-19-06",
+    "ip": "73.253.67.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference film ever cut then kitchen black. For turn opportunity attack. He he actually accept.\nWhile federal property everybody loss turn early. Compare hand east gas.",
+        "bio": "Skin minute else sometimes. Skin get could quite small face. Mind plan energy table."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
