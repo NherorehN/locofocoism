@@ -1,0 +1,25 @@
+{
+    "name": "Monique Garcia",
+    "age": 7,
+    "address": {
+        "street": "Collins Station",
+        "city": "North Valerieland",
+        "state": "Washington",
+        "zip": "70278"
+    },
+    "contact": {
+        "phone": "5569734532",
+        "servicePhone": "800100954"
+    },
+    "birthday": "2018-20-11",
+    "ip": "106.162.99.46",
+    "foo": "bar",
+    "profile": {
+        "about": "On watch power. Above light buy business. Short old plant person language serious dog.\nShare rise radio. Nor hit public crime you require who. Past blue simple.",
+        "bio": "Strong describe serve. Low plant story over prevent of. Start heavy catch interest media late.\nReason listen sit lead. Far class involve kind direction music."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
