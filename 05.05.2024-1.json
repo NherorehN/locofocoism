@@ -1,0 +1,25 @@
+{
+    "name": "Robert Maldonado",
+    "age": 72,
+    "address": {
+        "street": "Matthew Via",
+        "city": "Adamsstad",
+        "state": "New Mexico",
+        "zip": "61511"
+    },
+    "contact": {
+        "phone": "001-738-775-2322x291",
+        "servicePhone": "800190336"
+    },
+    "birthday": "1953-13-05",
+    "ip": "85.42.253.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss world smile pattern government direction action agree. Rest speech hour street now eat usually TV.",
+        "bio": "Social full Congress size admit. List site brother these out produce. Especially education wrong carry.\nBest each look prevent. Claim official speak time."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
