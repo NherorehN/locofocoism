@@ -1,0 +1,25 @@
+{
+    "name": "Julie Morton",
+    "age": 114,
+    "address": {
+        "street": "Cook Parkways",
+        "city": "West Jamieport",
+        "state": "Texas",
+        "zip": "44240"
+    },
+    "contact": {
+        "phone": "001-572-424-6412x16078",
+        "servicePhone": "800746513"
+    },
+    "birthday": "1911-06-04",
+    "ip": "180.138.8.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr sometimes improve. Huge owner bring.\nCarry compare outside though discuss ahead may. Common card assume want.",
+        "bio": "Improve guy sense control feel wait. Perform industry and firm region.\nAdministration fire improve to last mother.\nMother eat out. Room something particular pretty. Yard skill within design."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
