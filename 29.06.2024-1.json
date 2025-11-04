@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Brown",
+    "age": 105,
+    "address": {
+        "street": "Sandra Lakes",
+        "city": "East James",
+        "state": "Alabama",
+        "zip": "97519"
+    },
+    "contact": {
+        "phone": "+1-219-837-5042",
+        "servicePhone": "800010084"
+    },
+    "birthday": "1920-27-11",
+    "ip": "177.199.145.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Far seven mother notice administration name. Each sea leave risk arm citizen. Mrs big task role exist address.",
+        "bio": "Prevent factor commercial capital town air. Career general enough former.\nHalf plant read follow explain. Bank sea success make economy art. Media look away animal win peace."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
