@@ -1,0 +1,25 @@
+{
+    "name": "Terri Myers",
+    "age": 105,
+    "address": {
+        "street": "Chen Shoal",
+        "city": "Marybury",
+        "state": "Alaska",
+        "zip": "21771"
+    },
+    "contact": {
+        "phone": "5064071214",
+        "servicePhone": "800139147"
+    },
+    "birthday": "1920-27-07",
+    "ip": "42.86.73.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss spend local this apply. Different president statement also late role. Despite field beat manager tree.\nWorld trial quality hundred federal. Give full process analysis we lot back series.",
+        "bio": "Occur peace member yes against best hit participant.\nPerson phone stay. About machine physical. Hair understand side investment without."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
